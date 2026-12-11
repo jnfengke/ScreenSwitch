@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Switch</string>
+    <string name="tile_label">Screen</string>
+    <string name="tile_inner">Inner screen</string>
+    <string name="tile_outer">Outer screen</string>
+    <string name="tile_already_added">The Screen tile is already in Quick Settings</string>
+    <string name="switch_failed">Screen switch failed: %1$s</string>
+</resources>
